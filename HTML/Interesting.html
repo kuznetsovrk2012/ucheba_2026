@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Grid</title>
+  <style>
+    body {
+        margin: 0;
+        padding: 0;
+        background-color: #050505;
+        height: 100vh;
+        width: 100vw;
+        display: flex;
+        overflow: hidden;
+        justify-content: center;
+        align-items: center;
+        font-family: 'Courier New', monospace;
+    }
+
+    .instruction {
+        position: absolute;
+        color: rgba(255, 255, 255, 0.1);
+        pointer-events: none;
+        font-size: 24px;
+        text-transform: uppercase;
+        letter-spacing: 5px;
+        z-index: 10;
+        mix-blend-mode: exclusion;
+    }
+
+    #grid-container {
+        display: grid;
+        /* gap: 1px; */
+        /* размеры сетки задаются через JS */
+        transform-style: preserve-3d;
+        perspective: 1000px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="instruction">инструкция / instruction</div>
+  <div id="grid-container"></div>
+
+  <!-- тут твой JS для генерации сетки -->
+
+</body>
+</html>
