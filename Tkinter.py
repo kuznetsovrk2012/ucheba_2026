@@ -30,7 +30,7 @@
 import tkinter as tk
 
 root = tk.Tk()
-root.title("Поле крестики-нолики")
+root.title("Поле крестики-ноликиgnnfggnffngfgnf")
 root.geometry("300x300")
 def say_hi():
     print("Привет")
