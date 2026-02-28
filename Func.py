@@ -4,4 +4,3 @@
 # def repeat(word, count):
 #     print(word*count)
 # repeat("Америка", 3)
-print()
